@@ -45,7 +45,7 @@ Due to unresolved limitation on pyyaml, we can't keep comments from original yam
 Class `infrasim.model.CNode` shall take python dictionary from this yaml file as input, then start working. 
 
 ## data/vbmc.conf
-This is a runtime configuration file for `ipmi_sim`. It comes from a template at /usr/local/etc/infrasim/conf/vbmc.conf. Then this template is rendered with attributes from `infrasim.yml`, and is finally written here.
+This is a runtime configuration file for `ipmi_sim`. It comes from a template at `/usr/local/etc/infrasim/conf/vbmc.conf`. Then this template is rendered with attributes from `infrasim.yml`, and is finally written here.
 You can define below attributes in `infrasim.yml`:
 
     ---
@@ -69,12 +69,12 @@ You can define below attributes in `infrasim.yml`:
 
 or you can just not write them and infrasim-compute sets a reasonable default value for you.
 
-## data/<node_type>.emu
+## data/\<node_type\>.emu
 This is a runtime emulation file for `ipmi_sim`. If user sets target emulation data, it will be copied here. If user doesn't set a target, infrasim-compute shall get node `type` from `infrasim.yml`, then fetch the data from:
 
     /usr/local/etc/infrasim/<node_type>/<node_type>.emu
 
-## data/<node_type>_smbios.bin
+## data/\<node_type\>_smbios.bin
 This is a runtime bios binary for `qemu`. If user sets target binary, it will be copied here. If user doesn't set a target, infrasim-compute shall get node `type` from `infrasim.yml`, then fetch the data from:
 
     /usr/local/etc/infrasim/<node_type>/<node_type>_smbios.bin
@@ -83,14 +83,42 @@ This is a runtime bios binary for `qemu`. If user sets target binary, it will be
 Folder `script` reserved all control script for infrasim, especially for `impi_sim` now.
 
 ## chassiscontrol
+This is a script for `ipmi_sim` to do chassis control. If user sets target chassiscontrol script, it won't be copied here. If user doesn't set chassiscontrol script, infrasim-compute renders this script from:
+
+    /usr/local/etc/infrasim/script/chassiscontrol
+
+Several variables shall be taken into consideration to render this chassiscontrol, ***infrasim-compute has done this for you in `init_workspace()`***:
+
+    {{qemu_pid_file}}    # Once workspace is set, pid file is <workspace>/.<node_name>-node
+    {{startcmd}}         # Path of startcmd, user give it or <workspace>/script/startcmd
+    {{stopcmd}}          # Path of stopcmd, user give it or <workspace>/script/stopcmd
+    {{resetcmd}}         # Path of resetcmd, user give it or <workspace>/script/resetcmd
 
 ## lancontrol
+This is a script for `ipmi_sim` to do lan control. If user sets target lancontrol script, it won't be copied here. If user doesn't set lancontrol script, infrasim-compute renders this script from:
+
+    /usr/local/etc/infrasim/script/lancontrol
 
 ## startcmd
+This is a script for `ipmi_sim` to start compute simulation. This script is rendered from template at:
+
+    /usr/local/etc/infrasim/script/startcmd
+
+In `startcmd` implementation, we actually call `infrasim.qemu.start_qemu({{yaml_file}})`, and this function needs `yaml_file` path which is `<workspace>/data/infrasim.yml`.
 
 ## stopcmd
+This is a script for `ipmi_sim` to stop compute simulation. This script is rendered from template at:
+
+    /usr/local/etc/infrasim/script/stopcmd
+
+In `stopcmd` implementation, we actually call `infrasim.qemu.stop_qemu({{yaml_file}})`, and this function needs `yaml_file` path which is `<workspace>/data/infrasim.yml`.
 
 ## resetcmd
+This is a script for `ipmi_sim` to reset compute simulation. This script is rendered from template at:
+
+    /usr/local/etc/infrasim/script/resetcmd
+
+In `resetcmd` implementation, we actually call `infrasim.qemu.stop_qemu({{yaml_file}}); infrasim.qemu.start_qemu({{yaml_file}})`, and this function needs `yaml_file` path which is `<workspace>/data/infrasim.yml`.
 
 ## .pty0
 This is a hidden device for `ipmi_sim` and `socat` to use. The function serial over lan from `ipmi_sim` shall connect I/O stream from this device. User can set target device in `infrasim.yml`:
