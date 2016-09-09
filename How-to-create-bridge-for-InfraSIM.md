@@ -4,3 +4,5 @@
 * brctl sethello &lt; bridge name &gt; 1
 * brctl stp &lt; bridge name &gt; no
 * ifup &lt; bridge name &gt;
+
+**Note:** When creating bridge for InfraSIM, the current network connectivity will be disconnected.
