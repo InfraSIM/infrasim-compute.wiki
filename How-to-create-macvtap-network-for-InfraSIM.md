@@ -17,4 +17,4 @@
 
 2. #### Delete macvtap network device
          ip link set macvtap0 down
-         ip linke delete macvtap0
+         ip link delete macvtap0
