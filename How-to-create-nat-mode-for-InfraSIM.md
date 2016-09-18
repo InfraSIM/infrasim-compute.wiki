@@ -1,0 +1,1 @@
+"NAT" mode is the default network mode for simulated VM.
