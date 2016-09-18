@@ -1,12 +1,12 @@
 ### Create macvtap network device
-     ip link add link {physical network device} name {macvtap network device} type macvtap mode bridge
-     ip link set {macvtap network device} address {mac_address} up
-     ifconfig {macvtap network device} promisc
+     ip link add link < physical network device > name < macvtap network device > type macvtap mode bridge
+     ip link set < macvtap network device > address < mac_address > up
+     ifconfig < macvtap network device > promisc
 
 
 ### Delete macvtap network device
-     ip link set {macvtap network device} down
-     ip link delete {macvtap network device}
+     ip link set < macvtap network device > down
+     ip link delete < macvtap network device >
 
 
 ### For Example
