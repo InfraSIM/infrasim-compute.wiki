@@ -5,9 +5,9 @@ Ansible with version number higher than 2.0.0
 
 use below command to update ansible:
 
-'''
+```
 pip install --upgrade ansible
-'''
+```
 
 
 Steps:
