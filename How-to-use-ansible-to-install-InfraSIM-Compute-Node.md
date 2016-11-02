@@ -14,7 +14,11 @@ Steps:
 ===
 
 1. Install infrasim-compute with ansible-playbook 
-   <pre><code> ansible-playbook /path/to/infrasim-compute.yml </code></pre>
+
+   ```
+   ansible-playbook /path/to/infrasim-compute.yml
+   ```
+
 2. Change InfraSIM node type
    <pre><code> ansible testcompute -b -m shell -a "sed -i 's/^\(type: \).*/\1dell_r630/' /usr/local/infrasim/etc/infrasim.yml" </code></pre>
    __Note__: you change dell_r630 to any node type you would like to
