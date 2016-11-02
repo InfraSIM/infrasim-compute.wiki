@@ -20,18 +20,30 @@ Steps:
    ```
 
 2. Change InfraSIM node type
-   <pre><code> ansible testcompute -b -m shell -a "sed -i 's/^\(type: \).*/\1dell_r630/' /usr/local/infrasim/etc/infrasim.yml" </code></pre>
-   __Note__: you change dell_r630 to any node type you would like to
+   
+   ```
+   ansible testcompute -b -m shell -a "sed -i 's/^\(type: \).*/\1dell_r630/' /usr/local/infrasim/etc/infrasim.yml" 
+   ```
+
+   __Note__: you change dell_r630 to any node type you would like to.
+
 3. Stop InfraSIM node
-   <pre><code> ansible testcompute -b -m shell -a "infrasim-main stop" </code></pre>
+   
+   ```
+   ansible testcompute -b -m shell -a "infrasim-main stop"
+   ```
+
 4. Start InfraSIM node
-   <pre><code> ansible testcompute -b -m shell -a "setsid infrasim-main start" </code></pre>
+   
+   ``` 
+   ansible testcompute -b -m shell -a "setsid infrasim-main start"
+   ```
 
 ------
 infrasim-compute.yml
 ===
 
-<pre><code>
+```
 ---
 - name: Virtual Node for InfraSIM
   hosts: testcompute
@@ -68,4 +80,4 @@ infrasim-compute.yml
 
      - name: Start InfraSIM Service
        shell: setsid infrasim-main start
-</code></pre>
+```
