@@ -1,7 +1,7 @@
 Prerequisite:
 =============
 
-Ansible with version number higher than 2.0.0
+1. Ansible with version number higher than 2.0.0
 
 use below command to update ansible:
 
@@ -9,6 +9,7 @@ use below command to update ansible:
 pip install --upgrade ansible
 ```
 
+2. sshpass if requiring user/password explicitly to control managed node from ansible managing node
 
 Steps:
 ===
