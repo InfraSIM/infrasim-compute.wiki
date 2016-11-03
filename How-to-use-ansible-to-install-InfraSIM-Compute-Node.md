@@ -1,18 +1,26 @@
 Prerequisite:
 =============
 
-1. Ansible with version number higher than 2.0.0
+* Physcial or Virtual machine with Ubuntu 16.04 64-bit Linux running. 
+  https://cloud-images.ubuntu.com/releases/16.04/release/ contains most images if you'd like to start from virtual machines.
 
-use below command to update ansible:
+* Ansible with version number higher than 2.0.0
 
-```
-pip install --upgrade ansible
-```
+  use below command to update ansible:
 
-2. sshpass if requiring user/password explicitly to control managed node from ansible managing node
+  ```
+  sudo pip install --upgrade ansible
+  ```
+
+* sshpass if requiring user/password explicitly to control managed node from ansible managing node
+
+  ```
+  sudo apt-get update
+  sudo apt-get install sshpass
+  ``` 
 
 Steps:
-===
+======
 
 1. Install infrasim-compute with ansible-playbook 
 
