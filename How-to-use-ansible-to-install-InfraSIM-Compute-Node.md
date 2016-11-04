@@ -50,7 +50,7 @@ Steps:
 
 ------
 infrasim-compute.yml
-===
+====================
 
 ```
 ---
@@ -89,4 +89,68 @@ infrasim-compute.yml
 
      - name: Start InfraSIM Service
        shell: setsid infrasim-main start
+```
+
+Example inventory file
+=======================
+
+```
+#  Example inventory file identifying hosts running virtual server service
+#  Grouping identifier is type of server that the infrasim-compute application
+#  is simulating
+#
+#   - Comments begin with the '#' character
+#   - Blank lines are ignored
+#   - Groups of hosts are delimited by [header] elements
+#   - You can enter hostnames or ip addresses
+#   - A hostname/ip can be a member of multiple groups
+
+[quanta_t41]
+192.168.136.153
+
+[quanta_d51]
+192.168.136.250
+
+[s2600kp]
+192.168.134.117
+
+[s2600tp]
+192.168.129.49
+
+[s2600wtt]
+192.168.134.109
+
+[dell_c6320]
+192.168.134.141
+
+[dell_r730xd]
+192.168.134.17
+
+[dell_r730]
+
+[dell_r630]
+
+[dell_r630]
+
+[virtual_server:children]
+quanta_t41
+quanta_d51
+s2600kp
+s2600tp
+s2600wtt
+dell_r730xd
+dell_r730
+dell_r630
+dell_c6320
+
+[virtual_server:vars]
+ansible_connection=ssh
+ansible_user=infrasim
+ansible_port=22
+ansible_ssh_pass=infrasim
+
+ansible_become=true
+ansible_become_method=sudo
+#ansible_become_user=infrasim
+ansible_become_pass=infrasim
 ```
