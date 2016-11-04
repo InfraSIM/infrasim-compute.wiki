@@ -4,7 +4,7 @@ Prerequisite:
 * Physcial or Virtual machine with Ubuntu 16.04 64-bit Linux running. 
   https://cloud-images.ubuntu.com/releases/16.04/release/ contains most images if you'd like to start from virtual machines.
 
-* Ansible with version number higher than 2.0.0
+* Ansible with version number 2.2.0
 
   use below command to update ansible:
 
