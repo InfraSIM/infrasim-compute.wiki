@@ -3,10 +3,10 @@ You can fetch this box via a Vagrantfile we shall provide later, or build such a
 
 In this situation, 4 networks are in use:
 
-- 1st is for Vagrant adminstration
-- 2nd is for vitual BMC
-- 3rd is for virtual compute, specifially for PXE
-- 4th is virtual compute's data network
+- 1st `enp0s3` is for Vagrant adminstration
+- 2nd `enp0s8` is for vitual BMC
+- 3rd `enp0s9` is for virtual compute, specifially for PXE
+- 4th `enp0s10` is virtual compute's data network
 
 To enable 4 networks in virtualbox, we need to write infrasim vagrant file to add 3 more networks besides vagrant administration network:
 
