@@ -1,4 +1,4 @@
-* brctl addr &lt; bridge name &gt;
+* brctl addbr &lt; bridge name &gt;
 * brctl addif &lt; bridge name &gt; &lt; nic interface &gt;
 * brctl setfd &lt; bridge name &gt; 0
 * brctl sethello &lt; bridge name &gt; 1
