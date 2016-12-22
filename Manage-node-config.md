@@ -20,12 +20,14 @@ Infrasim will validate yaml file integrity and will refuse to manage the config 
 Let's set `node-1` as name and `~/new_config.yml` as configuration in below examples.
 
 ### Add configuration of your own
-`infrasim config add node-1 ~/new_config.yml`
+
+    infrasim config add node-1 ~/new_config.yml
 
 Add a config for the specified node `node-1`. If same name is already specified, infrasim will give a prompt to you that you need to call update commands.
 
 ### Update configuration
-`infrasim config update node-1 ~/new_config.yml`
+
+    infrasim config update node-1 ~/new_config.yml
 
 Update a config for the specified name. If the name is not in management, infrasim will give a prompt to you that you need to call add commands.
 
@@ -37,6 +39,7 @@ When you update a new configuration for node-1, you must want to start with this
 If you already have a node-1 in workspace `~/.infrasim/node-1`, infrasim will start node-1 using the config in existing workspace. That's what we implement intentionally to prevent careless overwrite. To apply new config in this scenario, please destroy the node first by `infrasim node destroy node-1`, then start it by `infrasim node start node-1`
 
 ### Delete configuration
-`infrasim config delete node-1`
+
+    infrasim config delete node-1
 
 Delete `~/.infrasim/.node_map/node-1.yml`
