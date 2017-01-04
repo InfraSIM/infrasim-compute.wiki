@@ -1,3 +1,4 @@
+* sudo apt-get install bridge-utils
 * brctl addbr &lt; bridge name &gt;
 * brctl addif &lt; bridge name &gt; &lt; nic interface &gt;
 * brctl setfd &lt; bridge name &gt; 0
