@@ -14,7 +14,7 @@ This folder is removed by this function call:
 # Structure
 The folder structure looks like this:
 
-    # This description is based on commit 578e1394f7345ebd949a38c9155affb4a44601b1
+    # This description is based on commit c520307dc05847c068a13ab678d9d19b46be2420
     <node_name>    # Root folder
         data                        # Data folder
             <node_type>.emu         # Emulation data
