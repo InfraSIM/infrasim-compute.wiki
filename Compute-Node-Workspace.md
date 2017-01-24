@@ -63,7 +63,7 @@ This is a copy of target infrasim configuration. It can comes from two sources:
 Due to unresolved limitation on pyyaml, we can't keep comments from original yaml file to this runtime copy. But critical attributes are exactly the same.
 Class `infrasim.model.CNode` shall take python dictionary from this yaml file as input, then start working. 
 
-## data/vbmc.conf
+## etc/vbmc.conf
 This is a runtime configuration file for `ipmi_sim`. It comes from a template at `/usr/local/infrasim/template/vbmc.conf`. Then this template is rendered with attributes from `infrasim.yml`, and is finally written here.
 You can define below attributes in `infrasim.yml`:
 
