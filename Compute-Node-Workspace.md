@@ -29,7 +29,7 @@ The folder structure looks like this:
             startcmd
             stopcmd
             resetcmd
-        sda.img (sdb.img, ...)      # disk image
+        sda.img (sdb.img, etc)      # disk image
         .serial                     # unix socket file to forward data
         .pty0                       # Serial device, created by socat, not here
         .<node_name>-socat          # pid file of socat
@@ -130,7 +130,7 @@ This is a script for `ipmi_sim` to reset compute simulation. This script is rend
 
 In `resetcmd` implementation, we actually call `infrasim.qemu.stop_qemu({{yaml_file}}); infrasim.qemu.start_qemu({{yaml_file}})`, and this function needs `yaml_file` path which is `<workspace>/etc/<node_name>.yml`.
 
-## sda.img (sdb.img, ...)
+## sda.img (sdb.img, etc)
 These files are disk images, whose number depends on the disk number read from `infrasim.yml`.
 
 ##.serial
