@@ -22,7 +22,6 @@ The folder structure looks like this:
         etc
             infrasim.yml            # Save runtime infrasim.yml
             vbmc.conf               # Render template with data from infrasim.yml
-
         script                      # Script folder
             chassiscontrol
             lancontrol
