@@ -19,7 +19,7 @@ Like below, 3 IP shares on same MAC.The 3 IP are InfraSIM OVA’s   br0, br1, en
 
 # Two possible ways to address it:
 
-* Post OBM setting w/ ip address
+* Post OBM setting w/ ip address instead of Mac like below:
 
 ```
 curl -k -X PUT  -H 'Content-Type: application/json'    -d '{ "nodeId": "<nodeid>", "service": "ipmi-obm-service", "config": { "user": "admin", "password": "admin", "host": "52:54:be:ef:9d:3d" } }'     https://localhost:9093/api/2.0/obms
