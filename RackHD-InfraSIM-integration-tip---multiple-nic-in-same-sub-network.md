@@ -1,3 +1,5 @@
+# problem description:
+
 The 3 yellow(as below) NIC in InfraSIM OVA will share the same MAC in RackHD OVA’s “arp -a”.
 
 RackHD OVA NIC (control network) <--> vSphere vSwtich <--> both InfraSIM OVA NIC 2(vBMC) and NIC 3 (br0 and QEMU NIC1) and NIC 4(br1 and QEMU NIC2)
@@ -14,4 +16,15 @@ Like below, 3 IP shares on same MAC.The 3 IP are InfraSIM OVA’s   br0, br1, en
 ? (172.31.128.4) at 00:50:56:bc:4a:85 [ether] on ens33
 ? (172.31.128.3) at 00:50:56:bc:4a:85 [ether] on ens33
 ```
+
+# Two possible ways to address it:
+
+* Post OBM setting w/ ip address
+
+```
+curl -k -X PUT  -H 'Content-Type: application/json'    -d '{ "nodeId": "<nodeid>", "service": "ipmi-obm-service", "config": { "user": "admin", "password": "admin", "host": "52:54:be:ef:9d:3d" } }'     https://localhost:9093/api/2.0/obms
+```
+
+* Connect vBMC and Qemu NIC1 together with br0 and attach VM NIC to br0 and ultimately connect to RackHD control network
+
 
