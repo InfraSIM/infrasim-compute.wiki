@@ -10,7 +10,7 @@ Two method to create a bridge:
     brctl setfd <bridge name> 0
     brctl sethello <bridge name> 1
     brctl stp <bridge name> no
-    ifup <bridge name>
+    sudo ifup <bridge name>
 
 **Note:** When creating bridge for InfraSIM, the current network connectivity will be disconnected.
 
