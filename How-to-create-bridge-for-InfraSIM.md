@@ -5,12 +5,12 @@ Two method to create a bridge:
 # Create in commandline by `brctl`
 
     sudo apt-get install bridge-utils
-    brctl addbr &lt; bridge name &gt;
-    brctl addif &lt; bridge name &gt; &lt; nic interface &gt;
-    brctl setfd &lt; bridge name &gt; 0
-    brctl sethello &lt; bridge name &gt; 1
-    brctl stp &lt; bridge name &gt; no
-    ifup &lt; bridge name &gt;
+    brctl addbr <bridge name>
+    brctl addif <bridge name> <nic interface>
+    brctl setfd <bridge name> 0
+    brctl sethello <bridge name> 1
+    brctl stp <bridge name> no
+    ifup <bridge name>
 
 **Note:** When creating bridge for InfraSIM, the current network connectivity will be disconnected.
 
