@@ -3,6 +3,12 @@ Two method to create a bridge:
 - Edit `/etc/network/interfaces` and give control to OS
 
 # Create in commandline by `brctl`
+Make `<nic interface>` to be a device just forward packet, and enable its promiscuous mode:
+
+    sudo ifconfig <nic interface> 0.0.0.0
+    sudo ifconfig <nic interface> promisc
+
+Then leverage the `<nic interface>` to build your bridge `<bridge name>`:
 
     sudo apt-get install bridge-utils
     brctl addbr <bridge name>
