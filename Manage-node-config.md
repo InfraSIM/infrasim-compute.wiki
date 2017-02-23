@@ -31,6 +31,13 @@ Add a config for the specified node `node-1`. If same name is already specified,
 
 Update a config for the specified name. If the name is not in management, infrasim will give a prompt to you that you need to call add commands.
 
+### Edit configuration
+
+    infrasim config edit node-1
+
+A substitution of to `update`, you can directly `edit` configuration for an existing node `node-1`. This open an editor editing the corresponding configuration file.
+Editor depends on your shell environment `EDITOR`, but takes `vi` as default if you have not ever set `EDITOR`.
+
 ### Apply new configuration
 When you update a new configuration for node-1, you must want to start with this new config.
 
