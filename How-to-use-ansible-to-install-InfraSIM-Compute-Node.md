@@ -39,13 +39,13 @@ Steps:
 3. Stop InfraSIM node
    
    ```
-   ansible testcompute -b -m shell -a "infrasim-main stop"
+   ansible testcompute -b -m shell -a "infrasim node stop"
    ```
 
 4. Start InfraSIM node
    
    ``` 
-   ansible testcompute -b -m shell -a "setsid infrasim-main start"
+   ansible testcompute -b -m shell -a "setsid infrasim node start"
    ```
 
 ------
@@ -84,11 +84,11 @@ infrasim-compute.yml
        shell: python setup.py install chdir={{ ansible_env.HOME }}/infrasim-compute
 
      - name: Init InfraSIM Service
-       shell: setsid infrasim-init
+       shell: setsid infrasim init
 
 
      - name: Start InfraSIM Service
-       shell: setsid infrasim-main start
+       shell: setsid infrasim node start
 ```
 
 Example inventory file
