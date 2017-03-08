@@ -31,5 +31,7 @@ name: rackhd
 type: quanta_t41
 ```
 4. Start rackhd node as below:
-```# sudo infrasim config add rackhd
-# sudo infrasim node start```
+```
+# sudo infrasim config add rackhd
+# sudo infrasim node start
+```
