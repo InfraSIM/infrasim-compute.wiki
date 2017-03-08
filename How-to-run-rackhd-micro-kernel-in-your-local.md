@@ -1,8 +1,12 @@
 1. download all the files from bintray (https://bintray.com/rackhd/binary/on-imagebuilder#files/builds)
 2. Go into the folder that you put the binaries into, and run a simple HTTP server with python as below:
-`# python -m SimpleHTTPServer 8000`
+
+```# python -m SimpleHTTPServer 8000```
+
 3. Prepare the infrasim.yml for rackhd as below:
-```compute:
+
+```
+compute:
   cmdline: "API_CB=10.62.59.69:8000 BASEFS=base.trusty.3.16.0-25-generic.squashfs.img
     OVERLAYFS=discovery.overlay.cpio.gz BOOTIF=52-54-BF-11-22-33"
   cpu:
@@ -27,5 +31,5 @@ name: rackhd
 type: quanta_t41
 ```
 4. Start rackhd node as below:
-`# sudo infrasim config add rackhd`
-`# sudo infrasim node start
+```# sudo infrasim config add rackhd
+# sudo infrasim node start```
