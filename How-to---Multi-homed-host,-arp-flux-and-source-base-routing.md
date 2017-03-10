@@ -73,7 +73,11 @@ net.ipv4.conf.default.arp_ignore = 1
 
 Modern kernels support these flags and are compiled with Advanced routing features. You can apply these without rebooting:
 
+```
 echo 2 > /proc/sys/net/ipv4/conf/default/arp_announce
 echo 1 > /proc/sys/net/ipv4/conf/default/arp_ignore
+```
+http://linuxinsight.com/proc_sys_net_ipv4_conf_eth0_arp_announce.html
+http://linuxinsight.com/proc_sys_net_ipv4_conf_eth0_arp_ignore.html
 
 Now you can verify that everything is working. Make sure to clear the arp cache of the computer you will use as a client. Then ping both interfaces and check the cache. Each address should have the correct MAC address listed.
