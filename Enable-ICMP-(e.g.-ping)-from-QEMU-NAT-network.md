@@ -1,3 +1,4 @@
+# Background
 We enable NAT for virtual node. Corresponding configuration is `compute:networks:-:network_mode`, e.g.:
 
     compute:
@@ -12,7 +13,9 @@ With these options, you will see InfraSIM starts qemu with a netdev of `user`, e
      -netdev user,id=netdev0 
      -device e1000,netdev=netdev0,mac=52:54:BE:c8:d1:18 
 
-Problem is, by default, you can't ping from this NIC from inside virtual node.
+**Problem is, by default, you can't ping from this NIC, from inside virtual node, to external world.**
+
+# Solution
 A quick solution is to run below command in the environment host qemu:
 
      sudo sh -c "echo \"0 2147483647\" > /proc/sys/net/ipv4/ping_group_range"
