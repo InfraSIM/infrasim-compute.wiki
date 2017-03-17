@@ -24,7 +24,7 @@ Here we select a VM with Ubuntu 16.04 installed as Vagrant host server.
 
     > $ sudo apt install ~/vagrant_1.9.2_x86_64.deb
 
-    > $ vagrant -version  **"to make sure Vagrant version as your expectation"**
+    > $ vagrant --version  **"to make sure Vagrant version as your expectation"**
 
 * Need to make sure your have all the build dependencies installed for vagrant-libvirt. 
   Ubuntu 12.04/14.04/16.04, Debian:
