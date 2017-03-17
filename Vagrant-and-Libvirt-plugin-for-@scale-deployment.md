@@ -6,7 +6,9 @@
 # Setup and Execution
 ## Vagrant and libvirt plugin setup
 Here we select a VM with Ubuntu 16.04 installed as Vagrant host server.
-* Vagrant installation: 
+* Vagrant host Environment Preparation: 
+   
+1.  Install Vagrant dependency
 
     > $ sudo apt-get install ruby-full
  
@@ -18,18 +20,21 @@ Here we select a VM with Ubuntu 16.04 installed as Vagrant host server.
 
     > $ bundle install
 
-* **OR** we can install the latest version vagrant from https://www.vagrantup.com/downloads.html
+2.  Install latest version vagrant from https://www.vagrantup.com/downloads.html
 
     > $ wget https://releases.hashicorp.com/vagrant/1.9.2/vagrant_1.9.2_x86_64.deb 
 
-    > $ sudo apt install ~/vagrant_1.9.2_x86_64.deb
+    > $ sudo dpkg -i vagrant_1.9.2_x86_64.deb
 
     > $ vagrant --version  **"to make sure Vagrant version as your expectation"**
 
-* Need to make sure your have all the build dependencies installed for vagrant-libvirt. 
-  Ubuntu 12.04/14.04/16.04, Debian:
+3.  Need to make sure your have all the build dependencies (in Ubuntu) installed for vagrant-libvirt. 
+
+**  Uncomment "deb-src" sources in "/etc/apt/sources.list"**
 
     > $ sudo apt-get update
+
+    > $ apt-get build-dep vagrant ruby-libvirt
 
     > $ sudo apt-get install qemu-kvm libvirt-bin libvirt-dev
 
@@ -39,7 +44,7 @@ Here we select a VM with Ubuntu 16.04 installed as Vagrant host server.
 
     > $ sudo adduser $USER libvirtd
 
-* Need to install vagrant-libvirt use standard vagrant plugin installation method.
+4.  Need to install vagrant-libvirt use standard vagrant plugin installation method.
 
     > $ vagrant plugin install vagrant-libvirt
 
