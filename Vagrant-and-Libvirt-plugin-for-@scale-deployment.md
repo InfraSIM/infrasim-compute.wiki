@@ -34,12 +34,13 @@ Here we select a VM with Ubuntu 16.04 installed as Vagrant host server.
     > $ sudo apt-get install qemu-kvm libvirt-bin libvirt-dev
 
     > $ sudo apt-get install qemu libvirt-bin ebtables dnsmasq
-    
+
     > $ sudo apt-get install libxslt-dev libxml2-dev libvirt-dev zlib1g-dev ruby-dev
 
     > $ sudo adduser $USER libvirtd
 
 * Need to install vagrant-libvirt use standard vagrant plugin installation method.
+
     > $ vagrant plugin install vagrant-libvirt
 
     > $ vagrant plugin list
