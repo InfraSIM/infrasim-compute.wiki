@@ -39,7 +39,7 @@ A substitution of to `update`, you can directly `edit` configuration for an exis
 Editor depends on your shell environment `EDITOR`, but takes `vi` as default if you have not ever set `EDITOR`.
 
 ### Apply new configuration
-When you update a new configuration for node-1, you must want to start with this new config.
+When you update a new configuration for node-1, you must want to start infrasim with this new config.
 
 **Please pay very attention here!**
 
