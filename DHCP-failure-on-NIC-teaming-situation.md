@@ -1,4 +1,4 @@
-In a lot of cases, InfraSIM runs inside a virtual machine, which is on vmware solution. And you have a robust network, which builds virtual switch on multiple physical adapters to form a NIC teaming. (Reference: [VMware Virtual Networking Concepts](http://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/techpaper/virtual_networking_concepts.pdf)) This makes InfraSIM virtual node fails to get DHCP.
+In a lot of cases, InfraSIM runs inside a virtual machine, which is on vmware solution. And you have a robust network, which builds virtual switch on multiple physical adapters to form a NIC teaming. (Reference: [VMware Virtual Networking Concepts](http://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/techpaper/virtual_networking_concepts.pdf)) This makes qemu (InfraSIM virtual node) fails to get DHCP OFFER packet.
 
 To simplify the model:
 ![NIC Teaming Situation](https://raw.githubusercontent.com/turtle-fly/hello-world/master/pic/nic_teaming.jpeg)
