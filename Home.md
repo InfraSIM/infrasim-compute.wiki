@@ -1,6 +1,6 @@
 Welcome to the infrasim-compute wiki!
 
-# InfraSIM Design
+# InfraSIM Feature
 - [Compute Node Workspace](https://github.com/InfraSIM/infrasim-compute/wiki/Compute-Node-Workspace)
 - [Manage Node Configuration](https://github.com/InfraSIM/infrasim-compute/wiki/Manage-node-config)
 - [Vagrant and Libvirt plugin for @scale deployment](https://github.com/InfraSIM/infrasim-compute/wiki/Vagrant-and-Libvirt-plugin-for-@scale-deployment)
