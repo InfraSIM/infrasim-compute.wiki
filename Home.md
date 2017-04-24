@@ -8,7 +8,7 @@ Welcome to the infrasim-compute wiki!
 
 # Possible Issue and Solution
 - [ARP flux issue: multiple IP on the same MAC address in your ARP table](https://github.com/InfraSIM/infrasim-compute/wiki/How-to--Multi-homed-host,-arp-flux-and-source-base-routing)
-- [DHCP failure on NIC teaming situation: DHCP OFFER is dropped by the bridge beyond the tap to InfraSIM qemu]()
+- [DHCP failure on NIC teaming situation: DHCP OFFER is dropped by the bridge beyond the tap to InfraSIM qemu](https://github.com/InfraSIM/infrasim-compute/wiki/DHCP-failure-on-NIC-teaming-situation)
 
 # How-to
 - [How to: create bridge for InfraSIM](https://github.com/InfraSIM/infrasim-compute/wiki/How-to-create-bridge-for-InfraSIM)
