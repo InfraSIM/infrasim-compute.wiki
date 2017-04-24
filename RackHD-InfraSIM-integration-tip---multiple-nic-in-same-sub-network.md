@@ -27,4 +27,4 @@ curl -k -X PUT  -H 'Content-Type: application/json'    -d '{ "nodeId": "<nodeid>
 
 * Connect vBMC and Qemu NIC1 together with br0 and attach VM NIC to br0 and ultimately connect to RackHD control network
 
-* Fix arp flux issue by [utility](https://github.com/InfraSIM/tools/tree/master/diag_arp_flux), on the environment host InfraSIM
+* Fix arp flux issue by [this utility](https://github.com/InfraSIM/tools/tree/master/diag_arp_flux), on the environment host InfraSIM
