@@ -17,6 +17,7 @@ Welcome to the infrasim-compute wiki!
 - [How to: remove files installed by "setup.py install"](https://github.com/InfraSIM/infrasim-compute/wiki/How-to-remove-files-installed-by-%22setup.py-install%22)
 - [How to: run RackHD micro kernel locally](https://github.com/InfraSIM/infrasim-compute/wiki/How-to-run-rackhd-micro-kernel-in-your-local)
 - [How to: use ansible to install InfraSIM Compute Node](https://github.com/InfraSIM/infrasim-compute/wiki/How-to-use-ansible-to-install-InfraSIM-Compute-Node)
+- [How to: integrate RackHD with multiple infrasim nodes in one OS](https://github.com/InfraSIM/infrasim-compute/wiki/How-to-integrate-RackHD-with-multiple-infrasim-nodes-in-one-OS)
 
 # MISC
 - [Dell interface example](https://github.com/InfraSIM/infrasim-compute/wiki/Interfaces-of-Dell-Server)
