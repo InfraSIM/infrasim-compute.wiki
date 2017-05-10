@@ -1,5 +1,4 @@
-# Tips on booting ESXI in InfraSIM:
-
+Below are tips on booting ESXI in InfraSIM.
 - You can download ESXI image from official VMWare site.
 - For YML configuration. Refer to http://infrasim.readthedocs.io/en/latest/configuration.html. 
   Pay special attention to below options in YML file. The `memory` is suggested to be greater than 4096. The `features` should be set to `+vmx` as below:
@@ -20,6 +19,5 @@
  
   We will add support to boot a bootable drive under lsisas3008 controller in future. But it's not supported currently.
 - Check module parameters in VM. The `/sys/module/kvm/parameters` must be `1` or `Y`. For Intel processor, `/sys/module/kvm_intel/parameters` must be `1` or `Y`. For AMD processor `/sys/module/kvm_intel/parameters` must be `1` or `Y`.
-- Set Promiscuous Mode to accept. To do this, in VSphere Client, open the Configuration tab of the underlying hypervisor hosting VM running InfraSIM inside, and select Networking. Then click Properties of the vSwitch, choose port group, edit, security, tick the checkbox to override setting and select Accept.
-- Start InfraSIM. It should be able to boot ESXI.
+- Ensure Promiscuous Mode is set to 'accept'. 
 
