@@ -18,7 +18,7 @@ Welcome to the infrasim-compute wiki!
 - [How to: run RackHD micro kernel locally](https://github.com/InfraSIM/infrasim-compute/wiki/How-to-run-rackhd-micro-kernel-in-your-local)
 - [How to: use ansible to install InfraSIM Compute Node](https://github.com/InfraSIM/infrasim-compute/wiki/How-to-use-ansible-to-install-InfraSIM-Compute-Node)
 - [How to: integrate RackHD with multiple infrasim nodes in one OS](https://github.com/InfraSIM/infrasim-compute/wiki/How-to-integrate-RackHD-with-multiple-infrasim-nodes-in-one-OS)
-- [How to: Tips on booting ESXi host in InfraSIM](https://github.com/InfraSIM/infrasim-compute/wiki/Tips-on-booting-ESXI-host-in-InfraSIM)
+- [How to: tips on booting ESXi host in InfraSIM](https://github.com/InfraSIM/infrasim-compute/wiki/Tips-on-booting-ESXI-host-in-InfraSIM)
 
 # MISC
 - [Dell interface example](https://github.com/InfraSIM/infrasim-compute/wiki/Interfaces-of-Dell-Server)
