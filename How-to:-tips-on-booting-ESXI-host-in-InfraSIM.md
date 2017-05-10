@@ -3,9 +3,9 @@
 - You can download ESXI image from official VMWare site.
 - For YML configuration. Refer to http://infrasim.readthedocs.io/en/latest/configuration.html. 
   Pay special attention to below options in YML file. The `memory` is suggested to be greater than 4096. The `features` should be set to `+vmx` as below.  
-  'compute:
+  compute:
     cpu: 
-        features: +vmx'
+        features: +vmx
 
   For 'networks' section, if 'network_mode' is set to 'nat', 'device' should be set to 'e1000'. If 'network_mode' is set to 'bridge', 'device' should be set according to actual virtual nic type.
 
