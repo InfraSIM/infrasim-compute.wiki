@@ -1,8 +1,8 @@
-Tips on booting ESXI in InfraSIM:
+#Tips on booting ESXI in InfraSIM:
 
 - You can download ESXI image from official VMWare site.
-- For YML configuration. Refer to 'http://infrasim.readthedocs.io/en/latest/configuration.html'. 
-  Pay special attention to below options in YML file. The 'memory' is suggested to be greater than 4096. The 'features' should be set to '+vmx' as below.  
+- For YML configuration. Refer to http://infrasim.readthedocs.io/en/latest/configuration.html. 
+  Pay special attention to below options in YML file. The `memory` is suggested to be greater than 4096. The `features` should be set to `+vmx` as below.  
   'compute:
     cpu: 
         features: +vmx'
