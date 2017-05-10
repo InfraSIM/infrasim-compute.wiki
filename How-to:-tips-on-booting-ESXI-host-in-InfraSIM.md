@@ -1,4 +1,4 @@
-#Tips on booting ESXI in InfraSIM:
+# Tips on booting ESXI in InfraSIM:
 
 - You can download ESXI image from official VMWare site.
 - For YML configuration. Refer to http://infrasim.readthedocs.io/en/latest/configuration.html. 
