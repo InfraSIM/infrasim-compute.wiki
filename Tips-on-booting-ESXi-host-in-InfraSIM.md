@@ -18,6 +18,6 @@ Below are tips on booting ESXi in InfraSIM.
   Set the bootable drive file to path to ESXi image in local VM to run InfraSIM in, and set boot index to that drive device.
  
   We will add support to boot a bootable drive under lsisas3008 controller in future. But it's not supported currently.
-- Check module parameters in VM. The `/sys/module/kvm/parameters/ignore_msrs` must be `1` or `Y`. For Intel processor, `/sys/module/kvm_intel/parameters/nested` must be `1` or `Y`. For AMD processor `/sys/module/kvm_intel/parameters/nested` must be `1` or `Y`.
+- Check module parameters in VM. The `/sys/module/kvm/parameters/ignore_msrs` must be `1` or `Y`. For Intel processor, `/sys/module/kvm_intel/parameters/nested` must be `1` or `Y`. For AMD processor `/sys/module/kvm_amd/parameters/nested` must be `1` or `Y`.
 - Ensure Promiscuous Mode is set to 'accept'. 
 
