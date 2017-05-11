@@ -19,7 +19,7 @@
 
 _We have some limitation as below, but will add support for them in future._
 
-_- For 'networks' section, if `network_mode` is set to `nat`, `device` option value `e1000` is required. If you set `vmxnet3` as network device, you may get failure in booting ESXi._
+_- For 'networks' section, if `network_mode` is set to `nat`, `device` option value `e1000` is required. If you set `vmxnet3` as network `device` option, you may get failure in booting ESXi._
 
 _- We will add support to boot a bootable drive under lsisas3008 controller in future. But it's not supported now._
 
