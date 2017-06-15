@@ -104,7 +104,7 @@ or you can just not write them and infrasim-compute sets a reasonable default va
 ## script
 Folder `script` reserved all control script for infrasim, especially for `impi_sim` now.
 
-## chassiscontrol
+## script/chassiscontrol
 This is a script for `ipmi_sim` to do chassis control. If user sets target chassiscontrol script, it won't be copied here. If user doesn't set chassiscontrol script, infrasim-compute renders this script from:
 
     /usr/local/infrasim/template/chassiscontrol
@@ -116,26 +116,26 @@ Several variables shall be taken into consideration to render this chassiscontro
     {{stopcmd}}          # Path of stopcmd, user give it or <workspace>/script/stopcmd
     {{resetcmd}}         # Path of resetcmd, user give it or <workspace>/script/resetcmd
 
-## lancontrol
+## script/lancontrol
 This is a script for `ipmi_sim` to do lan control. If user sets target lancontrol script, it won't be copied here. If user doesn't set lancontrol script, infrasim-compute renders this script from:
 
     /usr/local/infrasim/template/lancontrol
 
-## startcmd
+## script/startcmd
 This is a script for `ipmi_sim` to start compute simulation. This script is rendered from template at:
 
     /usr/local/infrasim/template/startcmd
 
 In `startcmd` implementation, we actually call `infrasim.qemu.start_qemu({{yaml_file}})`, and this function needs `yaml_file` path which is `<workspace>/etc/<node_name>.yml`.
 
-## stopcmd
+## script/stopcmd
 This is a script for `ipmi_sim` to stop compute simulation. This script is rendered from template at:
 
     /usr/local/infrasim/template/stopcmd
 
 In `stopcmd` implementation, we actually call `infrasim.qemu.stop_qemu({{yaml_file}})`, and this function needs `yaml_file` path which is `<workspace>/etc/<node_name>.yml`.
 
-## resetcmd
+## script/resetcmd
 This is a script for `ipmi_sim` to reset compute simulation. This script is rendered from template at:
 
     /usr/local/infrasim/template/resetcmd
