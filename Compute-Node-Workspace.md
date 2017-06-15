@@ -167,3 +167,6 @@ Record runtime pid of `ipmi_sim` of this infrasim-compute instance.
 
 ## .\<node_name\>-qemu
 Record runtime pid of `qemu` of this infrasim-compute instance.
+
+## .\<node_name\>-racadm
+Record runtime pid of `racadmsim` of this infrasim-compute instance. By default, `racadmsim` starts once a node's type is Dell.
