@@ -15,25 +15,29 @@ This folder is removed by this function call:
 The folder structure looks like this:
 
     # This description is based on commit c520307dc05847c068a13ab678d9d19b46be2420
-    <node_name>    # Root folder
-        data                        # Data folder
-            <node_type>.emu         # Emulation data
-            <node_type>_smbios.bin  # BIOS
-        etc
-            infrasim.yml            # Save runtime infrasim.yml
-            vbmc.conf               # Render template with data from infrasim.yml
-        script                      # Script folder
+    <node_name>        # root folder
+        etc/
+            infrasim.yml         # save runtime infrasim.yml
+            vbmc.conf            # render template with data from infrasim.yml
+        data/                    # data folder
+            vbmc.emu             # emulation data
+            bios.bin             # BIOS
+            ipmi_sim/            # ipmi_sim runtime, managed by ipmi_sim
+                sdr              # runtime sdr
+                sel              # runtime sel
+        script/                  # script folder
             chassiscontrol
             lancontrol
             startcmd
             stopcmd
             resetcmd
-        sda.img (sdb.img, etc)      # disk image
-        .serial                     # unix socket file to forward data
-        .pty0                       # Serial device, created by socat, not here
-        .<node_name>-socat          # pid file of socat
-        .<node_name>-ipmi           # pid file of ipmi
-        .<node_name>-qemu           # pid file of qemu
+        sda.img (sdb.img, etc)   # drive for nodes
+        .serial                  # unix socket file to forward serial data, managed by socat
+        .pty0                    # serial device, managed by socat
+        .<node_name>-socat       # pid file of socat
+        .<node_name>-ipmi        # pid file of ipmi
+        .<node_name>-qemu        # pid file of qemu
+        .<node_name>-racadm      # pid file of RACADM simulation
 
 
 # Folders and Files
@@ -50,7 +54,16 @@ This is a runtime bios binary for `qemu`. If user sets target binary, it will be
 
     /usr/local/infrasim/data/<node_type>/<node_type>_smbios.bin
 
-# etc
+## data/ipmi_sim
+This is ipmi_sim runtime, managed by ipmi_sim, instead of infrasim-compute.
+
+## data/ipmi_sim/sdr.*
+This is runtime SDR of the virtual BMC instance, which ipmi-console manipulates.
+
+## data/ipmi_sim/sel.*
+This is runtime SEL of the virtual BMC instance, which ipmi-console manipulates.
+
+## etc
 Folder `etc` reserved runtime configuration data for infrasim, such as infrasim configuration file and `ipmi_sim` configuration file. With exactly the same data, we assume you can start a same infrasim instance, including the same node type, same serial number, same network, etc.
 
 
