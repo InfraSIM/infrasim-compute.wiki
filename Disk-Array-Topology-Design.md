@@ -93,6 +93,8 @@ compute:
                number: 4
     type: disk_array                              # define the type of node.
 ```
+# Process of Infrasim-compute
+![](https://github.com/XiaowenJiang/pictures/blob/master/process_flow.png)
 
 ## Disk Array Json File
 A JSON file is generated to store the topology and drives.
